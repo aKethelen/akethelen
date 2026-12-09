@@ -11,7 +11,8 @@
 
 #
 
-![Banner](https://github.com/amisticaz/amisticaz/blob/main/Capa%20Linkedin%20(2).png)
+![Banner](<img width="1584" height="396" alt="Banner de LinkedIn minimalista para administrador (1)" src="https://github.com/user-attachments/assets/ef6f1872-38fc-4d0e-bb60-fca86852ee27" />
+)
 
 
 <p align="center">
