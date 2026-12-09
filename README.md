@@ -15,7 +15,7 @@
 
 
 <p align="center">
-  <img src="https://github.com/amiticaz/amisticaz/blob/main/Capa%20Linkedin%20(2).png" alt="Capa LinkedIn" />
+  <img width="1584" height="396" alt="Banner de LinkedIn minimalista para administrador (1)" src="https://github.com/user-attachments/assets/484efdda-3793-4dba-a1fd-e1a5f0670aab" />
 </p>
 
 
@@ -23,7 +23,7 @@
 #
 
 
-<p align="center">Estudante de Ciência da Computação na Faculdade Uniritter. Formação em Design gráfico, games e multimídia. Estou constantemente atualizando meus conhecimentos e buscando novos desafios na área de tecnologia. Tenho paixão por aprender e aplicar esses conhecimentos para criar soluções inovadoras.
+<p align="center">Estudante de Ciência da Computação na Faculdade Uniritter. Cursando Redes de Computadores através do Senai. Estou constantemente atualizando meus conhecimentos e buscando novos desafios na área de tecnologia. Tenho paixão por aprender e aplicar esses conhecimentos para criar soluções inovadoras.
 
 #
 
